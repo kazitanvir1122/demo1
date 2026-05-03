@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bengal Travels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">Bengal Travels</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destination">Destination</a></li>
+            <li><a href="#booking">Booking</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home">
+        <div class="hero-content">
+            <h1>Explore Beautiful Bangladesh</h1>
+            <p>Your dream trip starts here</p>
+            <a href="#booking" class="btn">Book Now</a>
+        </div>
+    </header>
+
+    <!-- Destination Section -->
+    <section id="destination" class="destination">
+        <h2>Popular Destinations</h2>
+
+        <div class="destination-container">
+            <div class="card">
+                <img src="cox bazar.jpg" alt="">
+                <h3>Cox's Bazar</h3>
+                <p>World's longest sea beach</p>
+            </div>
+
+            <div class="card">
+                <img src="sajek.jpg" alt="">
+                <h3>Sajek Valley</h3>
+                <p>Land of clouds</p>
+            </div>
+
+            <div class="card">
+                <img src="sundarbans.jpg" alt="">
+                <h3>Sundarbans</h3>
+                <p>Largest mangrove forest</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+        <h2>Book Your Trip</h2>
+
+        <form id="bookingForm">
+            <select id="place">
+                <option value="">Select Destination</option>
+                <option>Cox's Bazar</option>
+                <option>Sajek Valley</option>
+                <option>Sundarbans</option>
+                <option>Saint Martin</option>
+            </select>
+
+            <input type="date" id="date">
+
+            <input type="number" id="people" placeholder="Number of People">
+
+            <button type="button" onclick="bookTrip()">Confirm Booking</button>
+        </form>
+
+        <div id="message"></div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <h2>Travel Gallery</h2>
+
+        <div class="gallery-container">
+
+            <div class="gallery-card">
+                <img src="cox bazar.jpg" alt="">
+                <h3>Cox's Bazar</h3>
+            </div>
+
+            <div class="gallery-card">
+                <img src="sajek.jpg" alt="">
+                <h3>Sajek Valley</h3>
+            </div>
+
+            <div class="gallery-card">
+                <img src="sundarbans.jpg" alt="">
+                <h3>Sundarbans</h3>
+            </div>
+
+            <div class="gallery-card">
+                <img src="saint.jpg" alt="">
+                <h3>Saint Martin</h3>
+            </div>
+
+            <div class="gallery-card">
+                <img src="rangamati.jpg" alt="">
+                <h3>Rangamati</h3>
+            </div>
+
+            <div class="gallery-card">
+                <img src="tea.jpg" alt="">
+                <h3>Sylhet Tea Garden</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h3>Contact Us</h3>
+        <p>Email: kazit875@gmail.com</p>
+        <p>Phone: 01925687664</p>
+        <p>Location: Dhaka, Bangladesh</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
